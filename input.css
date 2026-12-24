@@ -1,0 +1,5 @@
+@import "tailwindcss" source(none);
+
+.menu {
+  @apply p-4 /* hidden on mobile */ md:block;
+}
